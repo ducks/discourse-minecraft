@@ -1,0 +1,11 @@
+name: DiscourseBoard
+version: '20261219'
+main: forum.BoardPlugin
+api-version: '1.21.11'
+commands:
+  forum:
+    description: Open the community noticeboard
+    permission: discourse.read
+permissions:
+  discourse.read:
+    default: true

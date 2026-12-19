@@ -1,0 +1,6 @@
+# The server reads public topics from this headless Discourse origin.
+forum: http://127.0.0.1:3063
+# Browser links use this public Discourse URL. Leave blank to omit links.
+public-url: http://localhost:3063
+# Zero includes all visible categories.
+category: 0
